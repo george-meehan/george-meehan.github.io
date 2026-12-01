@@ -45,9 +45,10 @@ h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.05;
 .facts div{background:var(--bg2);padding:14px 16px}
 .facts b{display:block;font-size:.95rem}
 .facts small{color:var(--muted);font-size:.78rem}
-.photo{position:relative;align-self:end;display:flex;justify-content:center}
-.photo::before{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:88%;aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--accent) 0%,#5a0a18 70%);opacity:.9}
-.photo img{position:relative;width:100%;max-width:340px;height:auto;aspect-ratio:447/559;object-fit:contain;display:block;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45));-webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent);mask-image:linear-gradient(to bottom,#000 88%,transparent)}
+.photo{position:relative;align-self:end;display:flex;justify-content:center;padding-bottom:48px}
+.photo-frame{position:relative;width:100%;max-width:340px;aspect-ratio:447/559}
+.photo-frame::before{content:"";position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--accent) 0%,#5a0a18 75%);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.photo-frame img{position:relative;display:block;width:100%;height:100%;object-fit:contain;-webkit-mask-image:linear-gradient(#000,#000),radial-gradient(closest-side,#000 99.5%,transparent 100%);-webkit-mask-size:100% 60%,100% 80%;-webkit-mask-position:top,bottom;-webkit-mask-repeat:no-repeat;mask-image:linear-gradient(#000,#000),radial-gradient(closest-side,#000 99.5%,transparent 100%);mask-size:100% 60%,100% 80%;mask-position:top,bottom;mask-repeat:no-repeat}
 
 /* sections */
 section{padding:80px 0;border-top:1px solid var(--line)}
@@ -103,7 +104,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:v
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr;padding-top:40px;gap:10px}
   .photo{order:-1}
-  .photo img{max-width:240px}
+  .photo{padding-bottom:8px}
+  .photo-frame{max-width:240px}
   .facts{grid-template-columns:1fr;margin-bottom:40px}
   .edu,.skills{grid-template-columns:1fr}
   .role{grid-template-columns:1fr;gap:6px}
@@ -153,7 +155,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:v
       </div>
     </div>
     <div class="photo">
-      <img src="121952114_4a4fq0wlit-Blue__3_-removebg-preview.png" alt="Portrait of George Meehan" width="447" height="559">
+      <div class="photo-frame"><img src="121952114_4a4fq0wlit-Blue__3_-removebg-preview.png" alt="Portrait of George Meehan" width="447" height="559"></div>
     </div>
   </div>
 </header>
