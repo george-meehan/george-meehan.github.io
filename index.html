@@ -47,7 +47,7 @@ h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.05;
 .facts small{color:var(--muted);font-size:.78rem}
 .photo{position:relative;align-self:end;display:flex;justify-content:center}
 .photo::before{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:88%;aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--accent) 0%,#5a0a18 70%);opacity:.9}
-.photo img{position:relative;width:100%;max-width:360px;display:block;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45))}
+.photo img{position:relative;width:100%;max-width:340px;height:auto;aspect-ratio:447/559;object-fit:contain;display:block;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45));-webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent);mask-image:linear-gradient(to bottom,#000 88%,transparent)}
 
 /* sections */
 section{padding:80px 0;border-top:1px solid var(--line)}
