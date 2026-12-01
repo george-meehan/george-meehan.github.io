@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>George Meehan · Finance · Cornell Dyson '29</title>
+<meta name="description" content="George Meehan — finance student at Cornell University's Dyson School. Research Analyst for Andy Krieger & Edenridge Trading. Experience, education, and skills.">
+<style>
+:root{
+  --bg:#0b1120; --bg2:#111a2e; --card:#141f36; --line:#22304d;
+  --text:#e8ecf4; --muted:#9aa7bf; --accent:#c8102e; --accent2:#e0475e; --gold:#d6b46a;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,17,32,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--serif);font-size:1.15rem;font-weight:600;letter-spacing:.3px}
+.brand span{color:var(--accent2)}
+.links{display:flex;gap:22px;font-size:.88rem;color:var(--muted)}
+.links a{transition:color .2s}
+.links a:hover,.links a.active{color:var(--text)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;font-size:.85rem;cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 80% 20%,rgba(200,16,46,.18),transparent 60%),radial-gradient(700px 400px at 10% 90%,rgba(214,180,106,.08),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:end;padding-top:64px}
+.eyebrow{font-size:.78rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.05;font-weight:600;margin-bottom:16px}
+.title{font-size:1.1rem;color:var(--muted);margin-bottom:26px;max-width:520px}
+.title strong{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-size:.92rem;font-weight:600;transition:transform .2s,background .2s,border-color .2s}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--muted);transform:translateY(-1px)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:56px}
+.facts div{background:var(--bg2);padding:14px 16px}
+.facts b{display:block;font-size:.95rem}
+.facts small{color:var(--muted);font-size:.78rem}
+.photo{position:relative;align-self:end;display:flex;justify-content:center}
+.photo::before{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:88%;aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--accent) 0%,#5a0a18 70%);opacity:.9}
+.photo img{position:relative;width:100%;max-width:360px;display:block;filter:drop-shadow(0 20px 30px rgba(0,0,0,.45))}
+
+/* sections */
+section{padding:80px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:34px}
+.sec-head .num{font-family:var(--serif);color:var(--accent2);font-size:1rem}
+h2{font-family:var(--serif);font-size:clamp(1.7rem,3.5vw,2.2rem);font-weight:600}
+.about p{font-size:1.12rem;color:#cfd6e4;max-width:760px;margin-bottom:16px}
+.about p:first-child{font-size:1.3rem;color:var(--text);font-family:var(--serif)}
+
+/* experience */
+.sub{font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:8px 0 18px}
+.sub:not(:first-of-type){margin-top:44px}
+.role{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:26px 0;border-bottom:1px dashed var(--line)}
+.role:last-child{border-bottom:none}
+.when{font-size:.85rem;color:var(--muted);padding-top:3px}
+.when .loc{display:block;font-size:.78rem;opacity:.8;margin-top:2px}
+.role h3{font-size:1.12rem;font-weight:650;margin-bottom:2px}
+.role .pos{color:var(--accent2);font-size:.95rem;font-weight:500;margin-bottom:10px}
+.role ul{list-style:none}
+.role li{position:relative;padding-left:18px;color:#c4ccdb;font-size:.97rem;margin-bottom:7px}
+.role li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.highlight{display:inline-block;background:rgba(214,180,106,.12);color:var(--gold);border:1px solid rgba(214,180,106,.3);border-radius:6px;padding:1px 7px;font-size:.82rem;font-weight:600;margin-left:6px;vertical-align:1px}
+
+/* education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{font-family:var(--serif);font-size:1.25rem;font-weight:600;margin-bottom:4px}
+.card .deg{color:var(--accent2);font-weight:500;margin-bottom:4px}
+.card .meta{color:var(--muted);font-size:.86rem;margin-bottom:14px}
+.card p{font-size:.94rem;color:#c4ccdb;margin-bottom:6px}
+.card p b{color:var(--text);font-weight:600}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{font-size:.86rem;padding:6px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:#d5dbe7;transition:border-color .2s,color .2s}
+.tag:hover{border-color:var(--accent);color:#fff}
+.card h4{font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--muted);max-width:540px;margin:0 auto 28px}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:.8rem}
+
+/* motion */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .38s ease-out,transform .38s ease-out}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:40px;gap:10px}
+  .photo{order:-1}
+  .photo img{max-width:240px}
+  .facts{grid-template-columns:1fr;margin-bottom:40px}
+  .edu,.skills{grid-template-columns:1fr}
+  .role{grid-template-columns:1fr;gap:6px}
+  .links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{padding:14px 24px;border-top:1px solid var(--line)}
+  .menu-btn{display:block}
+  section{padding:60px 0}
+}
+@media print{
+  nav,.cta,.photo{display:none}
+  body{background:#fff;color:#000}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="brand">George Meehan<span>.</span></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Finance · Cornell University</p>
+      <h1>George Meehan</h1>
+      <p class="title"><strong>B.S. candidate in Applied Economics &amp; Management</strong>, concentrating in Finance, at the Cornell Dyson School. <strong>Research Analyst</strong> for Andy Krieger &amp; Edenridge Trading.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:gjm246@cornell.edu">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/georgemeehan01" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <div class="facts">
+        <div><b>Cornell Dyson</b><small>Class of 2029 · Finance</small></div>
+        <div><b>Global macro research</b><small>Since September 2024</small></div>
+        <div><b>The Tribeca Club</b><small>Exploratory Division</small></div>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="121952114_4a4fq0wlit-Blue__3_-removebg-preview.png" alt="Portrait of George Meehan" width="447" height="559">
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap about reveal">
+    <div class="sec-head"><span class="num">01</span><h2>About</h2></div>
+    <p>I'm a finance student at Cornell's Dyson School, drawn to the point where market data meets real-world decisions.</p>
+    <p>Since 2024 I've worked as a research analyst for Andy Krieger, supporting his upcoming sequel to <em>The Money Bazaar</em>: mapping market regimes across equities, currencies, and commodities, modeling dislocation risk, and evaluating macro strategies on a risk-adjusted basis.</p>
+    <p>Outside of markets, I've filmed and cut practice for Cornell's Division I lacrosse program, played four years of varsity lacrosse, and spent nearly two years supporting a farm-to-prison garden and reentry program.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">02</span><h2>Experience</h2></div>
+
+    <p class="sub reveal">Professional</p>
+    <div class="role reveal">
+      <div class="when">Sep 2024 – Present<span class="loc">Delray Beach, FL</span></div>
+      <div>
+        <h3>Andy Krieger &amp; Edenridge Trading LLC</h3>
+        <p class="pos">Research Analyst</p>
+        <ul>
+          <li>Support research for Andy Krieger's upcoming book on global macro trading, the sequel to his bestseller <em>The Money Bazaar</em>.</li>
+          <li>Map historical correlations and price patterns across equity indices, currencies, and commodities to identify market regimes.</li>
+          <li>Build quantitative probability models to assess market dislocation risk, stress-testing portfolios against interest-rate spikes, currency crises, sovereign debt stress, and commodity supply disruptions.</li>
+          <li>Develop macro trading strategies, evaluating risk-adjusted returns via Sharpe ratio, maximum drawdown, and tail-risk metrics.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="role reveal">
+      <div class="when">Jun 2026 – Aug 2026<span class="loc">West Palm Beach, FL</span></div>
+      <div>
+        <h3>Dave Aronberg Law Firm</h3>
+        <p class="pos">Business Operations &amp; Legal Intern</p>
+        <ul>
+          <li>Executed legal and regulatory research to support attorneys in evaluating contracts, compliance requirements, and firm policies.</li>
+          <li>Supported due diligence by organizing records, synthesizing documentation, and preparing analytical reports for the legal team.</li>
+          <li>Partnered with cross-functional teams to streamline regulatory compliance processes and identify key operational inefficiencies.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="sub reveal">Campus Leadership</p>
+    <div class="role reveal">
+      <div class="when">Sep 2026 – Present<span class="loc">Ithaca, NY</span></div>
+      <div>
+        <h3>The Tribeca Club, Cornell</h3>
+        <p class="pos">Member, Exploratory Division</p>
+        <ul>
+          <li>Complete weekly education sessions spanning asset management, real estate private equity, equity research, credit, and marketing.</li>
+          <li>Collaborate with peers on case studies, stock pitches, and networking events with Wall Street professionals.</li>
+          <li>Deliver weekly financial market news round-ups, industry recruitment presentations, and Excel assessments.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="role reveal">
+      <div class="when">Sep 2025 – May 2026<span class="loc">Ithaca, NY</span></div>
+      <div>
+        <h3>Cornell Lacrosse</h3>
+        <p class="pos">Student Videographer</p>
+        <ul>
+          <li>Filmed and edited daily practice for a Division I program, supporting coaches in opponent scouting and player development.</li>
+          <li>Managed the full film workflow, from daily shot coordination with coaching staff to game-ready delivery.</li>
+          <li>Tagged and cut game footage by player and situation, giving coaches fast access to key clips for film sessions and recruiting.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="role reveal">
+      <div class="when">Aug 2021 – May 2025<span class="loc">Boca Raton, FL</span></div>
+      <div>
+        <h3>Investment Club, Saint Andrew's School</h3>
+        <p class="pos">Member</p>
+        <ul>
+          <li>Ran a community equity portfolio returning +14% overall and +22% on actively managed positions <span class="highlight">beat the S&amp;P 500 by 4%</span></li>
+          <li>Participated in weekly discussions on equity valuation, portfolio construction, and macro trends, and organized sessions with guest speakers from asset management, hedge funds, and investment banking.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="role reveal">
+      <div class="when">Aug 2021 – May 2025<span class="loc">Boca Raton, FL</span></div>
+      <div>
+        <h3>Saint Andrew's School Varsity Lacrosse</h3>
+        <p class="pos">Student-Athlete (Attack)</p>
+        <ul>
+          <li>Four-year varsity starter at attack; earned four varsity letters and Player of the Week honors for a top South Florida program.</li>
+          <li>Competed year-round on Leatherbacks Sweetlax and Swordfish club travel teams at regional and national events.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="sub reveal">Community Service</p>
+    <div class="role reveal">
+      <div class="when">Aug 2023 – May 2025<span class="loc">Boca Raton, FL</span></div>
+      <div>
+        <h3>GEO Group</h3>
+        <p class="pos">Volunteer / Intern</p>
+        <ul>
+          <li>Supported an on-site farm-to-prison garden program, monitoring soil preparation, seed procurement, and supply logistics while tracking harvest yields and weekly distribution of fresh produce.</li>
+          <li>Partnered with staff on reentry programming, organizing educational and vocational resources that prepare residents for reentry.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">03</span><h2>Education</h2></div>
+    <div class="edu">
+      <div class="card reveal">
+        <h3>Cornell University</h3>
+        <p class="deg">Dyson School of Applied Economics and Management</p>
+        <p class="meta">B.S. Applied Economics &amp; Management, Concentration in Finance · Expected May 2029 · Ithaca, NY</p>
+        <p><b>Coursework:</b> Financial Accounting, Statistics, Finance, Spreadsheet Modeling, Economics</p>
+        <p><b>Activities:</b> The Tribeca Club; Cornell Lacrosse (Student Videographer)</p>
+      </div>
+      <div class="card reveal">
+        <h3>Saint Andrew's School</h3>
+        <p class="deg">High School Diploma</p>
+        <p class="meta">May 2025 · Boca Raton, FL</p>
+        <p><b>Honors:</b> Cum Laude, National AP Scholar, National Latin Exam Gold Medalist, Headmaster's List, Honor Roll</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">04</span><h2>Skills &amp; Interests</h2></div>
+    <div class="skills">
+      <div class="card reveal">
+        <h4>Analysis &amp; Productivity</h4>
+        <div class="tags"><span class="tag">Excel</span><span class="tag">Spreadsheet Modeling</span><span class="tag">PowerPoint</span><span class="tag">Word</span><span class="tag">Google Workspace</span><span class="tag">Claude AI</span></div>
+      </div>
+      <div class="card reveal">
+        <h4>Media &amp; Design</h4>
+        <div class="tags"><span class="tag">Adobe Photoshop</span><span class="tag">Final Cut Pro</span><span class="tag">Canva</span><span class="tag">CapCut</span><span class="tag">YouTube Studio</span></div>
+      </div>
+      <div class="card reveal">
+        <h4>Interests</h4>
+        <div class="tags"><span class="tag">NBA &amp; NFL Analytics</span><span class="tag">Tournament Poker Strategy</span><span class="tag">Music Production</span><span class="tag">Soccer</span><span class="tag">Freshwater Fishing</span><span class="tag">Film (AMC A-List)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact reveal">
+    <div class="sec-head" style="justify-content:center"><span class="num">05</span><h2>Get in touch</h2></div>
+    <p>I'm recruiting for finance internships for Summer 2027 and 2028, and I'm always glad to talk markets.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:gjm246@cornell.edu">gjm246@cornell.edu</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/georgemeehan01" target="_blank" rel="noopener">linkedin.com/in/georgemeehan01 ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 George Meehan · Ithaca, NY</footer>
+
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'), links=document.querySelector('.links');
+  btn.addEventListener('click',function(){var o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');btn.setAttribute('aria-expanded','false')})});
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  } else { els.forEach(function(el){el.classList.add('in')}); }
+  var secs=document.querySelectorAll('main section'), navs=links.querySelectorAll('a');
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120, cur='';
+    secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id});
+    navs.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur)});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
